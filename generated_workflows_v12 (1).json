@@ -1,0 +1,1155 @@
+[
+  {
+    "workflow_id": "view-view-depth0",
+    "agentId": "agent-20251229-205529",
+    "title": "View View (Depth 0)",
+    "description": "Navigate to /manageAdvisors and view using 'View' button",
+    "user_goal": "VIEW View at nesting level 0",
+    "workflow_type": "from_scratch",
+    "confidence_level": "high",
+    "confidence_score": 1,
+    "navigation_path": [],
+    "prerequisites": [],
+    "starting_path": "/dashboard",
+    "domain": "https://testadmin.groupbenefitz.aitestpro.com",
+    "tags": [],
+    "step_count": 4,
+    "created_at": "2025-12-30T01:55:30.051246",
+    "steps": [
+      {
+        "step": 1,
+        "method": "action",
+        "content": {
+          "identifier": {
+            "type": "innertext",
+            "target": "Advisors",
+            "tag": "a"
+          },
+          "action": "click"
+        }
+      },
+      {
+        "step": 2,
+        "method": "action",
+        "content": {
+          "action": "navigation",
+          "value": "https://testadmin.groupbenefitz.aitestpro.com/manageAdvisors"
+        }
+      },
+      {
+        "step": 3,
+        "method": "confirmation",
+        "content": {
+          "type": "url",
+          "value": "/manageAdvisors"
+        }
+      },
+      {
+        "step": 4,
+        "method": "action",
+        "content": {
+          "identifier": {
+            "type": "innertext",
+            "target": "View",
+            "tag": "button"
+          },
+          "action": "click"
+        }
+      }
+    ],
+    "status": "pending"
+  },
+  {
+    "workflow_id": "create-advisor-add-new-depth0-page",
+    "agentId": "agent-20251229-205529",
+    "title": "Create New (Depth 0)",
+    "description": "Create prerequisites and navigate to create page",
+    "user_goal": "Create New at nesting level 0",
+    "workflow_type": "from_scratch",
+    "confidence_level": "high",
+    "confidence_score": 1,
+    "navigation_path": [],
+    "prerequisites": [],
+    "starting_path": "/dashboard",
+    "domain": "https://testadmin.groupbenefitz.aitestpro.com",
+    "tags": [],
+    "step_count": 12,
+    "created_at": "2025-12-30T01:55:38.190363",
+    "steps": [
+      {
+        "step": 1,
+        "method": "action",
+        "content": {
+          "identifier": {
+            "type": "innertext",
+            "target": "Advisors",
+            "tag": "a"
+          },
+          "action": "click"
+        }
+      },
+      {
+        "step": 2,
+        "method": "action",
+        "content": {
+          "action": "navigation",
+          "value": "https://testadmin.groupbenefitz.aitestpro.com/manageAdvisors"
+        }
+      },
+      {
+        "step": 3,
+        "method": "confirmation",
+        "content": {
+          "type": "url",
+          "value": "/manageAdvisors"
+        }
+      },
+      {
+        "step": 4,
+        "method": "action",
+        "content": {
+          "identifier": {
+            "type": "innertext",
+            "target": "+\u00a0Add New",
+            "tag": "button"
+          },
+          "action": "click"
+        }
+      },
+      {
+        "step": 5,
+        "method": "action",
+        "content": {
+          "action": "navigation",
+          "value": "https://testadmin.groupbenefitz.aitestpro.com/manageAdvisors/addAdvisor"
+        }
+      },
+      {
+        "step": 6,
+        "method": "confirmation",
+        "content": {
+          "type": "url",
+          "value": "/manageAdvisors/addAdvisor"
+        }
+      },
+      {
+        "method": "action",
+        "content": {
+          "identifier": {
+            "type": "name",
+            "target": "firstName",
+            "tag": "input"
+          },
+          "action": "update",
+          "value": "John Smith"
+        },
+        "step": 7
+      },
+      {
+        "method": "action",
+        "content": {
+          "identifier": {
+            "type": "name",
+            "target": "lastName",
+            "tag": "input"
+          },
+          "action": "update",
+          "value": "Smithson Lee"
+        },
+        "step": 8
+      },
+      {
+        "method": "action",
+        "content": {
+          "identifier": {
+            "type": "name",
+            "target": "phoneNum",
+            "tag": "input"
+          },
+          "action": "update",
+          "value": "(415) 123-4567"
+        },
+        "step": 9
+      },
+      {
+        "method": "action",
+        "content": {
+          "identifier": {
+            "type": "name",
+            "target": "email",
+            "tag": "input"
+          },
+          "action": "update",
+          "value": "example@email.org"
+        },
+        "step": 10
+      },
+      {
+        "method": "action",
+        "content": {
+          "identifier": {
+            "type": "name",
+            "target": "adminrole",
+            "tag": "select"
+          },
+          "action": "select",
+          "value": "admin"
+        },
+        "step": 11
+      },
+      {
+        "step": 12,
+        "method": "action",
+        "content": {
+          "identifier": {
+            "type": "innertext",
+            "target": "Submit",
+            "tag": "button"
+          },
+          "action": "click"
+        }
+      }
+    ],
+    "status": "pending"
+  },
+  {
+    "workflow_id": "create-corporate-add-new-depth0-page",
+    "agentId": "agent-20251229-205529",
+    "title": "Create New (Depth 0)",
+    "description": "Create prerequisites and navigate to create page",
+    "user_goal": "Create New at nesting level 0",
+    "workflow_type": "from_scratch",
+    "confidence_level": "high",
+    "confidence_score": 1,
+    "navigation_path": [],
+    "prerequisites": [],
+    "starting_path": "/dashboard",
+    "domain": "https://testadmin.groupbenefitz.aitestpro.com",
+    "tags": [],
+    "step_count": 38,
+    "created_at": "2025-12-30T01:55:57.063567",
+    "steps": [
+      {
+        "step": 1,
+        "method": "action",
+        "content": {
+          "identifier": {
+            "type": "innertext",
+            "target": "Corporate Customers",
+            "tag": "a"
+          },
+          "action": "click"
+        }
+      },
+      {
+        "step": 2,
+        "method": "action",
+        "content": {
+          "action": "navigation",
+          "value": "https://testadmin.groupbenefitz.aitestpro.com/manageCorporates"
+        }
+      },
+      {
+        "step": 3,
+        "method": "confirmation",
+        "content": {
+          "type": "url",
+          "value": "/manageCorporates"
+        }
+      },
+      {
+        "step": 4,
+        "method": "action",
+        "content": {
+          "identifier": {
+            "type": "innertext",
+            "target": "+\u00a0Add New",
+            "tag": "button"
+          },
+          "action": "click"
+        }
+      },
+      {
+        "step": 5,
+        "method": "action",
+        "content": {
+          "action": "navigation",
+          "value": "https://testadmin.groupbenefitz.aitestpro.com/manageCorporates/addCorporate"
+        }
+      },
+      {
+        "step": 6,
+        "method": "confirmation",
+        "content": {
+          "type": "url",
+          "value": "/manageCorporates/addCorporate"
+        }
+      },
+      {
+        "method": "action",
+        "content": {
+          "identifier": {
+            "type": "name",
+            "target": "parentidrole",
+            "tag": "select"
+          },
+          "action": "select",
+          "value": "USA"
+        },
+        "step": 7
+      },
+      {
+        "method": "action",
+        "content": {
+          "identifier": {
+            "type": "name",
+            "target": "parentidrole",
+            "tag": "select"
+          },
+          "action": "select",
+          "value": "US"
+        },
+        "step": 8
+      },
+      {
+        "method": "action",
+        "content": {
+          "identifier": {
+            "type": "name",
+            "target": "paymentPlatform",
+            "tag": "select"
+          },
+          "action": "select",
+          "value": "Small Business"
+        },
+        "step": 9
+      },
+      {
+        "method": "action",
+        "content": {
+          "identifier": {
+            "type": "name",
+            "target": "nameofcorporation",
+            "tag": "input"
+          },
+          "action": "update",
+          "value": "New Business Ventures Inc."
+        },
+        "step": 10
+      },
+      {
+        "method": "action",
+        "content": {
+          "identifier": {
+            "type": "name",
+            "target": "planenrollmentdate",
+            "tag": "select"
+          },
+          "action": "select",
+          "value": "US"
+        },
+        "step": 11
+      },
+      {
+        "method": "action",
+        "content": {
+          "identifier": {
+            "type": "name",
+            "target": "contactEmail",
+            "tag": "input"
+          },
+          "action": "update",
+          "value": "example@company.com"
+        },
+        "step": 12
+      },
+      {
+        "method": "action",
+        "content": {
+          "identifier": {
+            "type": "name",
+            "target": "Street Address",
+            "tag": "input"
+          },
+          "action": "update",
+          "value": "123 Main St."
+        },
+        "step": 13
+      },
+      {
+        "method": "action",
+        "content": {
+          "identifier": {
+            "type": "name",
+            "target": "StreetAddreess2",
+            "tag": "input"
+          },
+          "action": "update",
+          "value": "12345 Maple Street"
+        },
+        "step": 14
+      },
+      {
+        "method": "action",
+        "content": {
+          "identifier": {
+            "type": "name",
+            "target": "apt_suite",
+            "tag": "input"
+          },
+          "action": "update",
+          "value": "Suite 101"
+        },
+        "step": 15
+      },
+      {
+        "method": "action",
+        "content": {
+          "identifier": {
+            "type": "name",
+            "target": "city",
+            "tag": "input"
+          },
+          "action": "update",
+          "value": "Chicago"
+        },
+        "step": 16
+      },
+      {
+        "method": "action",
+        "content": {
+          "identifier": {
+            "type": "name",
+            "target": "country",
+            "tag": "select"
+          },
+          "action": "select",
+          "value": "United States"
+        },
+        "step": 17
+      },
+      {
+        "method": "action",
+        "content": {
+          "identifier": {
+            "type": "name",
+            "target": "Province",
+            "tag": "select"
+          },
+          "action": "select",
+          "value": "Ontario"
+        },
+        "step": 18
+      },
+      {
+        "method": "action",
+        "content": {
+          "identifier": {
+            "type": "name",
+            "target": "postalcode",
+            "tag": "input"
+          },
+          "action": "update",
+          "value": "94301"
+        },
+        "step": 19
+      },
+      {
+        "method": "action",
+        "content": {
+          "identifier": {
+            "type": "name",
+            "target": "adminfirstname",
+            "tag": "input"
+          },
+          "action": "update",
+          "value": "David R Smith"
+        },
+        "step": 20
+      },
+      {
+        "method": "action",
+        "content": {
+          "identifier": {
+            "type": "name",
+            "target": "adminlastname",
+            "tag": "input"
+          },
+          "action": "update",
+          "value": "Smith Corporate Services"
+        },
+        "step": 21
+      },
+      {
+        "method": "action",
+        "content": {
+          "identifier": {
+            "type": "name",
+            "target": "adminphone",
+            "tag": "input"
+          },
+          "action": "update",
+          "value": "(201) 123-4567"
+        },
+        "step": 22
+      },
+      {
+        "method": "action",
+        "content": {
+          "identifier": {
+            "type": "name",
+            "target": "email",
+            "tag": "input"
+          },
+          "action": "update",
+          "value": "corporate@example.com"
+        },
+        "step": 23
+      },
+      {
+        "method": "action",
+        "content": {
+          "identifier": {
+            "type": "name",
+            "target": "adminrole",
+            "tag": "select"
+          },
+          "action": "select",
+          "value": "Board Member"
+        },
+        "step": 24
+      },
+      {
+        "method": "action",
+        "content": {
+          "identifier": {
+            "type": "label",
+            "target": "No",
+            "tag": "input"
+          },
+          "action": "click"
+        },
+        "step": 25
+      },
+      {
+        "method": "action",
+        "content": {
+          "identifier": {
+            "type": "label",
+            "target": "Yes",
+            "tag": "input"
+          },
+          "action": "click"
+        },
+        "step": 26
+      },
+      {
+        "method": "action",
+        "content": {
+          "identifier": {
+            "type": "label",
+            "target": "Three Months",
+            "tag": "input"
+          },
+          "action": "click"
+        },
+        "step": 27
+      },
+      {
+        "method": "action",
+        "content": {
+          "identifier": {
+            "type": "label",
+            "target": "Three Months",
+            "tag": "input"
+          },
+          "action": "click"
+        },
+        "step": 28
+      },
+      {
+        "method": "action",
+        "content": {
+          "identifier": {
+            "type": "label",
+            "target": "Six Months",
+            "tag": "input"
+          },
+          "action": "click"
+        },
+        "step": 29
+      },
+      {
+        "method": "action",
+        "content": {
+          "identifier": {
+            "type": "label",
+            "target": "Custom",
+            "tag": "input"
+          },
+          "action": "click"
+        },
+        "step": 30
+      },
+      {
+        "method": "action",
+        "content": {
+          "identifier": {
+            "type": "label",
+            "target": "Yes",
+            "tag": "input"
+          },
+          "action": "click"
+        },
+        "step": 31
+      },
+      {
+        "method": "action",
+        "content": {
+          "identifier": {
+            "type": "label",
+            "target": "No",
+            "tag": "input"
+          },
+          "action": "click"
+        },
+        "step": 32
+      },
+      {
+        "method": "action",
+        "content": {
+          "identifier": {
+            "type": "label",
+            "target": "paymentInfo",
+            "tag": "input"
+          },
+          "action": "click"
+        },
+        "step": 33
+      },
+      {
+        "method": "action",
+        "content": {
+          "identifier": {
+            "type": "label",
+            "target": "paymentInfo",
+            "tag": "input"
+          },
+          "action": "click"
+        },
+        "step": 34
+      },
+      {
+        "method": "action",
+        "content": {
+          "identifier": {
+            "type": "label",
+            "target": "Yes",
+            "tag": "input"
+          },
+          "action": "click"
+        },
+        "step": 35
+      },
+      {
+        "method": "action",
+        "content": {
+          "identifier": {
+            "type": "label",
+            "target": "Yes",
+            "tag": "input"
+          },
+          "action": "click"
+        },
+        "step": 36
+      },
+      {
+        "method": "action",
+        "content": {
+          "identifier": {
+            "type": "name",
+            "target": "field_30",
+            "tag": "input"
+          },
+          "action": "update",
+          "value": "123 Main St"
+        },
+        "step": 37
+      },
+      {
+        "step": 38,
+        "method": "action",
+        "content": {
+          "identifier": {
+            "type": "innertext",
+            "target": "Submit",
+            "tag": "button"
+          },
+          "action": "click"
+        }
+      }
+    ],
+    "status": "pending"
+  },
+  {
+    "workflow_id": "create--depth2",
+    "agentId": "agent-20251229-205529",
+    "title": "Create  (Depth 2)",
+    "description": "Navigate to /manageAdvisors/{manageAdvisorId}/viewAdvisor and create using '+' button",
+    "user_goal": "CREATE  at nesting level 2",
+    "workflow_type": "from_scratch",
+    "confidence_level": "high",
+    "confidence_score": 1,
+    "navigation_path": [],
+    "prerequisites": [],
+    "starting_path": "/dashboard",
+    "domain": "https://testadmin.groupbenefitz.aitestpro.com",
+    "tags": [],
+    "step_count": 21,
+    "created_at": "2025-12-30T01:56:05.618177",
+    "steps": [
+      {
+        "step": 1,
+        "method": "action",
+        "content": {
+          "identifier": {
+            "type": "innertext",
+            "target": "Advisors",
+            "tag": "a"
+          },
+          "action": "click"
+        }
+      },
+      {
+        "step": 2,
+        "method": "action",
+        "content": {
+          "action": "navigation",
+          "value": "https://testadmin.groupbenefitz.aitestpro.com/manageAdvisors"
+        }
+      },
+      {
+        "step": 3,
+        "method": "confirmation",
+        "content": {
+          "type": "url",
+          "value": "/manageAdvisors"
+        }
+      },
+      {
+        "step": 4,
+        "method": "action",
+        "content": {
+          "identifier": {
+            "type": "innertext",
+            "target": "Johhnie",
+            "tag": "a"
+          },
+          "action": "click"
+        }
+      },
+      {
+        "step": 5,
+        "method": "action",
+        "content": {
+          "action": "navigation",
+          "value": "https://testadmin.groupbenefitz.aitestpro.com/manageAdvisors/{manageAdvisorId}/viewAdvisor"
+        }
+      },
+      {
+        "step": 6,
+        "method": "confirmation",
+        "content": {
+          "type": "url",
+          "value": "/manageAdvisors/{manageAdvisorId}/viewAdvisor"
+        }
+      },
+      {
+        "step": 7,
+        "method": "action",
+        "content": {
+          "identifier": {
+            "type": "innertext",
+            "target": "+",
+            "tag": "button"
+          },
+          "action": "click"
+        }
+      },
+      {
+        "method": "action",
+        "content": {
+          "identifier": {
+            "type": "name",
+            "target": "nameofcorporation",
+            "tag": "input"
+          },
+          "action": "update",
+          "value": "Capital Management Advisors"
+        },
+        "step": 8
+      },
+      {
+        "method": "action",
+        "content": {
+          "identifier": {
+            "type": "name",
+            "target": "brokerType",
+            "tag": "select"
+          },
+          "action": "select",
+          "value": "Level 2"
+        },
+        "step": 9
+      },
+      {
+        "method": "action",
+        "content": {
+          "identifier": {
+            "type": "name",
+            "target": "primaryPhone",
+            "tag": "input"
+          },
+          "action": "update",
+          "value": "(408) 123-4567"
+        },
+        "step": 10
+      },
+      {
+        "method": "action",
+        "content": {
+          "identifier": {
+            "type": "name",
+            "target": "secondaryPhone",
+            "tag": "input"
+          },
+          "action": "update",
+          "value": "(123) 456-7890"
+        },
+        "step": 11
+      },
+      {
+        "method": "action",
+        "content": {
+          "identifier": {
+            "type": "name",
+            "target": "email",
+            "tag": "input"
+          },
+          "action": "update",
+          "value": "viewadvisor@ advisorservices.com"
+        },
+        "step": 12
+      },
+      {
+        "method": "action",
+        "content": {
+          "identifier": {
+            "type": "name",
+            "target": "email",
+            "tag": "input"
+          },
+          "action": "update",
+          "value": "viewAdvisor@advisor.com"
+        },
+        "step": 13
+      },
+      {
+        "method": "action",
+        "content": {
+          "identifier": {
+            "type": "name",
+            "target": "email",
+            "tag": "input"
+          },
+          "action": "update",
+          "value": "example@advisor.com"
+        },
+        "step": 14
+      },
+      {
+        "method": "action",
+        "content": {
+          "identifier": {
+            "type": "name",
+            "target": "Street Address",
+            "tag": "input"
+          },
+          "action": "update",
+          "value": "123 Main St"
+        },
+        "step": 15
+      },
+      {
+        "method": "action",
+        "content": {
+          "identifier": {
+            "type": "name",
+            "target": "StreetAddreess2",
+            "tag": "input"
+          },
+          "action": "update",
+          "value": "1401 Market St."
+        },
+        "step": 16
+      },
+      {
+        "method": "action",
+        "content": {
+          "identifier": {
+            "type": "name",
+            "target": "city",
+            "tag": "input"
+          },
+          "action": "update",
+          "value": "Chicago"
+        },
+        "step": 17
+      },
+      {
+        "method": "action",
+        "content": {
+          "identifier": {
+            "type": "name",
+            "target": "country",
+            "tag": "select"
+          },
+          "action": "select",
+          "value": "United States"
+        },
+        "step": 18
+      },
+      {
+        "method": "action",
+        "content": {
+          "identifier": {
+            "type": "name",
+            "target": "Province",
+            "tag": "select"
+          },
+          "action": "select",
+          "value": "Ontario"
+        },
+        "step": 19
+      },
+      {
+        "method": "action",
+        "content": {
+          "identifier": {
+            "type": "name",
+            "target": "postalcode",
+            "tag": "input"
+          },
+          "action": "update",
+          "value": "90210"
+        },
+        "step": 20
+      },
+      {
+        "step": 21,
+        "method": "action",
+        "content": {
+          "identifier": {
+            "type": "innertext",
+            "target": "Submit",
+            "tag": "button"
+          },
+          "action": "click"
+        }
+      }
+    ],
+    "status": "pending"
+  },
+  {
+    "workflow_id": "view-advisors",
+    "agentId": "agent-20251229-205529",
+    "title": "Navigate to Advisors",
+    "description": "View Advisors page",
+    "user_goal": "Access Advisors",
+    "workflow_type": "from_scratch",
+    "confidence_level": "high",
+    "confidence_score": 1,
+    "navigation_path": [],
+    "prerequisites": [],
+    "starting_path": "/dashboard",
+    "domain": "https://testadmin.groupbenefitz.aitestpro.com",
+    "tags": [],
+    "step_count": 3,
+    "created_at": "2025-12-30T01:56:05.619336",
+    "steps": [
+      {
+        "step": 1,
+        "method": "action",
+        "content": {
+          "identifier": {
+            "type": "innertext",
+            "target": "Advisors",
+            "tag": "a"
+          },
+          "action": "click"
+        }
+      },
+      {
+        "step": 2,
+        "method": "action",
+        "content": {
+          "action": "navigation",
+          "value": "https://testadmin.groupbenefitz.aitestpro.com/manageAdvisors"
+        }
+      },
+      {
+        "step": 3,
+        "method": "confirmation",
+        "content": {
+          "type": "url",
+          "value": "/manageAdvisors"
+        }
+      }
+    ],
+    "status": "pending"
+  },
+  {
+    "workflow_id": "view-corporate-customers",
+    "agentId": "agent-20251229-205529",
+    "title": "Navigate to Corporate Customers",
+    "description": "View Corporate Customers page",
+    "user_goal": "Access Corporate Customers",
+    "workflow_type": "from_scratch",
+    "confidence_level": "high",
+    "confidence_score": 1,
+    "navigation_path": [],
+    "prerequisites": [],
+    "starting_path": "/dashboard",
+    "domain": "https://testadmin.groupbenefitz.aitestpro.com",
+    "tags": [],
+    "step_count": 3,
+    "created_at": "2025-12-30T01:56:05.619677",
+    "steps": [
+      {
+        "step": 1,
+        "method": "action",
+        "content": {
+          "identifier": {
+            "type": "innertext",
+            "target": "Corporate Customers",
+            "tag": "a"
+          },
+          "action": "click"
+        }
+      },
+      {
+        "step": 2,
+        "method": "action",
+        "content": {
+          "action": "navigation",
+          "value": "https://testadmin.groupbenefitz.aitestpro.com/manageCorporates"
+        }
+      },
+      {
+        "step": 3,
+        "method": "confirmation",
+        "content": {
+          "type": "url",
+          "value": "/manageCorporates"
+        }
+      }
+    ],
+    "status": "pending"
+  },
+  {
+    "workflow_id": "view-members",
+    "agentId": "agent-20251229-205529",
+    "title": "Navigate to Members",
+    "description": "View Members page",
+    "user_goal": "Access Members",
+    "workflow_type": "from_scratch",
+    "confidence_level": "high",
+    "confidence_score": 1,
+    "navigation_path": [],
+    "prerequisites": [],
+    "starting_path": "/dashboard",
+    "domain": "https://testadmin.groupbenefitz.aitestpro.com",
+    "tags": [],
+    "step_count": 3,
+    "created_at": "2025-12-30T01:56:05.619908",
+    "steps": [
+      {
+        "step": 1,
+        "method": "action",
+        "content": {
+          "identifier": {
+            "type": "innertext",
+            "target": "Members",
+            "tag": "a"
+          },
+          "action": "click"
+        }
+      },
+      {
+        "step": 2,
+        "method": "action",
+        "content": {
+          "action": "navigation",
+          "value": "https://testadmin.groupbenefitz.aitestpro.com/manageMembers"
+        }
+      },
+      {
+        "step": 3,
+        "method": "confirmation",
+        "content": {
+          "type": "url",
+          "value": "/manageMembers"
+        }
+      }
+    ],
+    "status": "pending"
+  },
+  {
+    "workflow_id": "view-marketing-brochures",
+    "agentId": "agent-20251229-205529",
+    "title": "Navigate to Marketing Brochures",
+    "description": "View Marketing Brochures page",
+    "user_goal": "Access Marketing Brochures",
+    "workflow_type": "from_scratch",
+    "confidence_level": "high",
+    "confidence_score": 1,
+    "navigation_path": [],
+    "prerequisites": [],
+    "starting_path": "/dashboard",
+    "domain": "https://testadmin.groupbenefitz.aitestpro.com",
+    "tags": [],
+    "step_count": 3,
+    "created_at": "2025-12-30T01:56:05.620148",
+    "steps": [
+      {
+        "step": 1,
+        "method": "action",
+        "content": {
+          "identifier": {
+            "type": "innertext",
+            "target": "Marketing Brochures",
+            "tag": "a"
+          },
+          "action": "click"
+        }
+      },
+      {
+        "step": 2,
+        "method": "action",
+        "content": {
+          "action": "navigation",
+          "value": "https://testadmin.groupbenefitz.aitestpro.com/brochures"
+        }
+      },
+      {
+        "step": 3,
+        "method": "confirmation",
+        "content": {
+          "type": "url",
+          "value": "/brochures"
+        }
+      }
+    ],
+    "status": "pending"
+  }
+]
